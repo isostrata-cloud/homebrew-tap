@@ -2,27 +2,27 @@
 class Iso < Formula
   desc "Command-line interface for Isostrata apps and databases"
   homepage "https://isostrata.com"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://isostrata.com/get/iso-0.1.0-macos-arm64.tar.gz"
-      sha256 "154751ba921cc87f0b549b184ab1c74b6a0966924ebdfbc75fd741052c80a0e4"
+      url "https://isostrata.com/get/iso-0.1.1-macos-arm64.tar.gz"
+      sha256 "29b6484b6eaba92eae367ad3ab9be690af3fb05fe26f10466c37cac3ff9e16bb"
     end
     on_intel do
-      url "https://isostrata.com/get/iso-0.1.0-macos-amd64.tar.gz"
-      sha256 "6d4993c2050194495daddded58deb9d01af1bfd82885dd0ad45ba473eb0257f8"
+      url "https://isostrata.com/get/iso-0.1.1-macos-amd64.tar.gz"
+      sha256 "7c539a1768f64fd4c5809cf7d4c4dddc20f8ad8e8dacce0a6cf2dac3f2058c20"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://isostrata.com/get/iso-0.1.0-linux-arm64.tar.gz"
-      sha256 "371c7f12cd44cb63384320b97e4732e6c0dcbe091c2aa2aefe84a8ef8f10c4c1"
+      url "https://isostrata.com/get/iso-0.1.1-linux-arm64.tar.gz"
+      sha256 "065fd426145422f2ef5d7a459f816226ea619f65e2d1a5079a331598306468c2"
     end
     on_intel do
-      url "https://isostrata.com/get/iso-0.1.0-linux-amd64.tar.gz"
-      sha256 "240110d0f32e32904b08be01422ed86978d2207a31bca9e6f6c576dbe7f685d5"
+      url "https://isostrata.com/get/iso-0.1.1-linux-amd64.tar.gz"
+      sha256 "1fb18163597db3500b0481b2141fccc0b70276ebb0d0bc81cfed0764682865c7"
     end
   end
 
